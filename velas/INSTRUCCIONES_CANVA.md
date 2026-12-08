@@ -40,7 +40,7 @@ Aprendí a hacer velas de parafina en vaso desde cero: derretir la cera a baño 
 
 **4. Matriz de Eisenhower**
 - Hacer ahora: comprar parafina, mechas, esencias y vasos. Hacer las 3 velas antes del sábado.
-- Programar: decorar los vasos con listón. Tomar fotos de todo el proceso.
+- Programar: decorar las velas con flores y ramitas. Tomar fotos de todo el proceso.
 - Delegar: pedirle a mi mamá que me acompañe a comprar. Pedirle a mi hermano que tome fotos.
 - Eliminar: ver redes sociales mientras trabajo. Comprar adornos caros que no hacían falta.
 
@@ -55,8 +55,8 @@ Aprendí a hacer velas de parafina en vaso desde cero: derretir la cera a baño 
 - Lun 7 dic: armé mi infografía y revisé la lista de cotejo.
 
 **6. Evidencias** (2 recuadros para fotos)
-- Proceso: derritiendo la parafina a baño María junto con la crayola para darle color.
-- Resultado: mis 3 velas terminadas: azul con morado (lavanda), naranja (naranja dulce) y verde (menta).
+- Proceso (foto4.jpg): agregando gotas de esencia a la cera morada, ya derretida con crayola.
+- Resultado (foto6.jpg): mis 3 velas terminadas: naranja (naranja dulce), azul con morado (lavanda) y verde (pino), cada una decorada.
 
 **7. Ventajas y desventajas**
 - Ventajas: es barato. Relaja y aromatiza. Se puede regalar o vender. Cada vela queda única.
@@ -77,15 +77,15 @@ Aprendí a hacer velas de parafina en vaso desde cero: derretir la cera a baño 
 ### 1. Portada
 - "Proyecto Personal" · "Mejor versión de mí ♥" · "Crea, Enciende, Brilla"
 - Título: Velas artesanales — de parafina en vaso · hechas a mano
-- Imagen grande de 3 velas en vasos (naranja, azul con morado, verde)
+- Foto grande de mis 3 velas: `fotos/foto6.jpg`
 - Nombre: Javier Ortiz Tolentino · Grupo: 1TM20 · Escuela: CECyT 16 · Materia: Desarrollo Personal · Entrega: 8 de diciembre de 2026
 
 ### 2. Ejemplo del proyecto: Velas artesanales
 | Tipo de vela | Descripción | Mi vela |
 |---|---|---|
-| 1. Relajante | Vela con aroma a lavanda que ayuda a calmarse y descansar mejor, ideal para la noche. | Azul con morado, en capas, aroma a lavanda. |
-| 2. Energizante | Vela de olor cítrico que da sensación de frescura y ánimo, buena para estudiar. | Naranja, con esencia de naranja dulce. |
-| 3. Refrescante | Vela de aroma a menta que deja el cuarto con olor a limpio y se siente fresca. | Verde, con esencia de menta. |
+| 1. Relajante | Vela con aroma a lavanda que ayuda a calmarse y descansar mejor, ideal para la noche. | Azul con morado en capas, lavanda y una flor blanca. |
+| 2. Energizante | Vela de olor cítrico que da sensación de frescura y ánimo, buena para estudiar. | Naranja en dos tonos, naranja dulce y hojas de cactus. |
+| 3. Navideña | Vela con aroma a pino que llena la casa de ambiente de diciembre, perfecta para regalar. | Verde, aroma a pino, con ramita y frutos rojos. |
 
 Frase: Las velas son color, aroma y calma en un solo vaso
 
@@ -115,7 +115,7 @@ Frase: Conocerme es el primer paso para crecer
 | 1. Investigar cómo se hacen las velas de parafina. | Entender el proceso y las medidas de seguridad. | Ver tutoriales en español y leer guías confiables. |
 | 2. Conseguir todos los materiales. | Tener todo listo antes de empezar. | Hacer una lista con precios y comprar en una sola salida. |
 | 3. Elaborar 3 velas de distinto color y aroma. | Lograr velas parejas y sin grietas. | Hacer primero una vela de prueba y corregir errores. |
-| 4. Presentar mi producto final. | Entregar velas bonitas y bien presentadas. | Decorar los vasos con listón y tomar buenas fotos. |
+| 4. Presentar mi producto final. | Entregar velas bonitas y bien presentadas. | Decorar las velas con flores artificiales y tomar buenas fotos. |
 
 Frase: Mi camino en la elaboración de velas
 
@@ -151,23 +151,23 @@ Frase: ¡Proyecto completado con éxito!
 | Mié 2 dic | Preparación | Lavé los vasos, pegué las mechas al fondo y rallé las crayolas. |
 | Jue 3 dic | Vela 1: azul y morado | Primera vela en dos capas con lavanda. Se hundió alrededor de la mecha. |
 | Vie 4 dic | Corrección y vela 2 | Rellené el hoyo de la primera vela e hice la vela naranja. |
-| Sáb 5 dic | Vela 3: verde | Hice la vela de menta, ya sin errores. |
-| Dom 6 dic | Secado y detalles | Corté las mechas, limpié los vasos, puse listones y tomé fotos. |
+| Sáb 5 dic | Vela 3: verde | Hice la vela verde de pino, ya sin errores. |
+| Dom 6 dic | Secado y detalles | Corté las mechas, limpié los vasos, las decoré y tomé fotos. |
 | Lun 7 dic | Entrega final | Armé la infografía y este archivo, y revisé la lista de cotejo. |
 
 ### 9. Matriz de Eisenhower
 - 1. Urgente e importante — Hacer ahora: Comprar parafina, mechas, esencias y vasos. · Preparar la cocina con medidas de seguridad. · Hacer las 3 velas antes del sábado.
-- 2. No urgente e importante — Programar: Decorar los vasos con listón. · Tomar fotos de cada paso del proceso. · Armar mi infografía el lunes.
+- 2. No urgente e importante — Programar: Decorar las velas con flores y ramitas. · Tomar fotos de cada paso del proceso. · Armar mi infografía el lunes.
 - 3. Urgente y no importante — Delegar: Pedirle a mi mamá que me acompañe a comprar. · Pedirle a mi hermano que tome algunas fotos. · Preguntarle a mi familia qué aroma le gusta más.
 - 4. No urgente y no importante — Eliminar: Ver redes sociales mientras trabajo. · Hacer diseños muy complicados con moldes. · Comprar adornos caros que no hacían falta.
 
-### 10–11. Procedimiento de mis velas (6 recuadros para foto, 3 por página)
-1. **Ingredientes:** Reuní todo antes de empezar: parafina, mechas con base, crayolas, esencias de lavanda, naranja y menta, y 3 vasos de vidrio.
+### 10–11. Procedimiento de mis velas (3 fotos por página: `fotos/foto1.jpg` a `fotos/foto6.jpg`, en orden)
+1. **Ingredientes:** Reuní todo antes de empezar: parafina en hojuelas, esencias aromáticas, vasos de vidrio, mecha de algodón y flores artificiales para decorar.
 2. **Baño María de la cera:** Puse la parafina en un recipiente dentro de una olla con agua caliente. Nunca directo al fuego, porque es inflamable.
-3. **Derretir la crayola:** Con la cera ya líquida, agregué pedacitos de crayola sin papel y moví hasta que el color quedó parejo.
-4. **Poner esencia:** Apagué el fuego, esperé a que bajara un poco la temperatura y agregué unas gotas de esencia. Luego vacié en los vasos.
+3. **Derretir la crayola:** Le quité el papel a las crayolas y, con la cera ya líquida, agregué pedacitos y moví hasta que el color quedó parejo.
+4. **Poner esencia:** Apagué el fuego, esperé a que bajara un poco la temperatura y agregué unas gotas de esencia, moviendo con un palito. Luego vacié en los vasos.
 5. **Secado:** Dejé reposar las velas varias horas a temperatura ambiente, sin moverlas ni meterlas al refri para que no se agrietaran.
-6. **3 velas listas:** Corté la mecha a 1 cm, limpié los vasos y les puse un listón. ¡Por fin quedaron listas mis 3 velas!
+6. **3 velas listas:** Corté la mecha, limpié los vasos y decoré cada una: cactus a la naranja, una flor a la azul y pino con frutos rojos a la verde.
 
 ### 12. Mi proyecto: Luz de Colores
 - Misión: Hacer velas artesanales de parafina, a mano y con colores y aromas que ayuden a las personas a relajarse y a darle un toque especial a su espacio.
