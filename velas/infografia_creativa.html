@@ -1,0 +1,236 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><title>Infografía creativa · Mis velas artesanales</title>
+<link rel="stylesheet" href="fonts/fonts.css"><style>
+@page{size:11in 17in;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#ece6f5}
+body{font-family:'Nunito',sans-serif;color:#2E2A4A;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.f{font-family:'Fredoka',sans-serif} .h{font-family:'Caveat',cursive}
+.poster{width:11in;height:17in;margin:0 auto;position:relative;overflow:hidden;
+  background:radial-gradient(circle at 10% 40%,#efe6ff 0,transparent 260px),radial-gradient(circle at 95% 55%,#e2efff 0,transparent 260px),
+  radial-gradient(circle at 5% 85%,#e0f6ea 0,transparent 260px),radial-gradient(circle at 95% 95%,#ffe9d4 0,transparent 280px),#FFFBF4}
+/* encabezado de noche */
+.night{position:relative;height:280px;background:linear-gradient(160deg,#1f1946,#3a2a6e 60%,#2b3f7a);color:#fff;padding:26px 40px 0}
+.st{position:absolute;color:#fff}
+.drips{position:absolute;left:0;top:279px;width:1056px;height:92px;z-index:2}
+.night .kick{display:inline-block;font-family:'Fredoka';font-weight:600;letter-spacing:2px;font-size:13px;text-transform:uppercase;border:1.5px solid #ffffff88;border-radius:30px;padding:4px 14px}
+.night h1{font-family:'Caveat';font-weight:700;font-size:104px;line-height:.82;margin-top:10px;
+  background:linear-gradient(90deg,#c7b2ff,#8ec5ff 40%,#8ff0b9 70%,#ffc27a);-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 0 18px rgba(255,214,107,.25))}
+.night .who{margin-top:12px;font-size:15.5px;font-weight:700;color:#e4defa}
+.night .who b{color:#fff}
+.hero{position:absolute;right:46px;top:22px;display:flex;align-items:flex-end;gap:2px;z-index:3}
+.hero .glow{position:absolute;inset:-30px -40px 20px;background:radial-gradient(circle,#ffd66b55,transparent 65%)}
+.body{position:relative;z-index:3;padding:0 34px}
+/* componentes */
+.fn{position:relative;display:inline-block;width:40px;height:52px;flex:0 0 40px}
+.fn b{position:absolute;left:0;right:0;top:17px;text-align:center;color:#fff;font-family:'Fredoka';font-size:20px}
+.ttl{display:flex;align-items:center;gap:8px;font-family:'Fredoka';font-weight:600;font-size:25px;margin-bottom:6px}
+.card{background:#fff;border-radius:22px;padding:12px 18px 14px;border:2.5px solid var(--c);box-shadow:6px 6px 0 var(--cc)}
+.ic{width:17px;height:17px;flex:0 0 17px;margin-top:2px}
+.polaroid{background:#fff;padding:10px 10px 8px;box-shadow:0 10px 22px rgba(40,25,90,.22);position:relative;border-radius:4px}
+.polaroid img{display:block;width:100%;object-fit:cover;border-radius:2px}
+.polaroid .cap{font-family:'Caveat';font-size:23px;line-height:1;text-align:center;padding-top:6px;color:#2E2A4A}
+.tape{position:absolute;top:-14px;left:50%;width:110px;height:28px;transform:translateX(-50%) rotate(-3deg);background:#ffffffaa;border:1px solid #e3dcef;box-shadow:0 2px 4px rgba(0,0,0,.08)}
+.note{background:#FFF1B8;padding:18px 20px 16px;box-shadow:0 10px 18px rgba(80,60,0,.16);position:relative}
+.note:after{content:"";position:absolute;right:0;bottom:0;border-width:0 0 26px 26px;border-style:solid;border-color:transparent transparent #f3dc86 #fff6d2}
+.row{display:grid;gap:18px;margin-bottom:13px}
+.jar{border-radius:16px 16px 22px 22px;padding:8px 11px;background:var(--cc);border:2px solid var(--c);font-size:13.4px;line-height:1.28;position:relative}
+.jar:before{content:"";position:absolute;left:18%;right:18%;top:-7px;height:7px;background:var(--c);border-radius:6px 6px 0 0}
+.jar b{display:block;font-family:'Fredoka';font-weight:600;font-size:16px;color:var(--c)}
+.az{--c:#3B7FD0;--cc:#E1EEFC}.mo{--c:#7A4FCB;--cc:#EEE6FC}.na{--c:#F0882A;--cc:#FDEBDA}.ve{--c:#36A46E;--cc:#DDF3E6}
+.stamp{position:absolute;font-family:'Fredoka';font-weight:700;color:#d23b5a;border:3.5px solid #d23b5a;border-radius:10px;padding:2px 12px;font-size:22px;letter-spacing:2px;transform:rotate(-12deg);opacity:.85;background:#fff8}
+.smart{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.sl{text-align:center;font-size:13.2px;line-height:1.27}
+.sl .L{width:54px;height:54px;margin:0 auto 4px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:var(--c);color:#fff;display:grid;place-items:center;font-family:'Fredoka';font-weight:700;font-size:28px;box-shadow:0 0 0 5px var(--cc)}
+.sl b{display:block;color:var(--c);font-family:'Fredoka';font-weight:600;font-size:15px;margin-bottom:2px}
+.melt{display:grid;grid-template-columns:repeat(8,1fr);align-items:end;gap:4px;position:relative;margin-top:-16px}
+.melt .d{text-align:center;font-size:12.4px;line-height:1.2}
+.melt .d b{display:block;font-family:'Fredoka';font-weight:600;font-size:14px;color:var(--c)}
+.shelf{height:10px;border-radius:8px;background:linear-gradient(90deg,#7A4FCB,#3B7FD0,#36A46E,#F0882A);margin:-4px 0 6px}
+.eis{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.eq{border-radius:14px;padding:8px 11px;font-size:13.2px;line-height:1.28;color:#fff;background:var(--c)}
+.eq b{display:block;font-family:'Fredoka';font-weight:600;font-size:16px}
+ul.l{list-style:none} ul.l li{display:flex;gap:7px;margin:3px 0;font-size:14px;line-height:1.25}
+.src{font-size:10.8px;line-height:1.45;color:#5b5677;background:#ffffffd9;border-radius:14px;padding:8px 14px;border:1.5px dashed #cfc3ea}
+.src b{font-family:'Fredoka';color:#2E2A4A}
+</style></head><body><div class="poster">
+
+<div class="night"><span class="st" style="left:673px;top:48px;font-size:16px;opacity:0.73">✦</span><span class="st" style="left:158px;top:220px;font-size:20px;opacity:0.45">✦</span><span class="st" style="left:128px;top:139px;font-size:10px;opacity:0.42">✦</span><span class="st" style="left:898px;top:117px;font-size:8px;opacity:0.52">✦</span><span class="st" style="left:879px;top:25px;font-size:20px;opacity:0.46">✦</span><span class="st" style="left:467px;top:171px;font-size:20px;opacity:0.87">✦</span><span class="st" style="left:822px;top:22px;font-size:10px;opacity:0.42">✦</span><span class="st" style="left:282px;top:84px;font-size:16px;opacity:0.47">✦</span><span class="st" style="left:251px;top:156px;font-size:12px;opacity:0.68">✦</span><span class="st" style="left:380px;top:36px;font-size:20px;opacity:0.69">✦</span><span class="st" style="left:394px;top:105px;font-size:8px;opacity:0.67">✦</span><span class="st" style="left:138px;top:154px;font-size:8px;opacity:0.71">✦</span><span class="st" style="left:1026px;top:184px;font-size:20px;opacity:0.61">✦</span><span class="st" style="left:653px;top:129px;font-size:20px;opacity:0.86">✦</span><span class="st" style="left:750px;top:86px;font-size:10px;opacity:0.80">✦</span><span class="st" style="left:509px;top:30px;font-size:20px;opacity:0.55">✦</span><span class="st" style="left:1023px;top:234px;font-size:12px;opacity:0.76">✦</span><span class="st" style="left:599px;top:165px;font-size:8px;opacity:0.46">✦</span><span class="st" style="left:866px;top:52px;font-size:12px;opacity:0.48">✦</span><span class="st" style="left:1011px;top:117px;font-size:8px;opacity:0.88">✦</span><span class="st" style="left:168px;top:205px;font-size:20px;opacity:0.69">✦</span><span class="st" style="left:652px;top:97px;font-size:12px;opacity:0.70">✦</span><span class="st" style="left:944px;top:27px;font-size:8px;opacity:0.87">✦</span><span class="st" style="left:980px;top:188px;font-size:8px;opacity:0.43">✦</span><span class="st" style="left:644px;top:175px;font-size:20px;opacity:0.90">✦</span><span class="st" style="left:922px;top:82px;font-size:16px;opacity:0.84">✦</span>
+ <span class="kick">Proyecto personal · Desarrollo Personal</span>
+ <h1>Mis velas<br>artesanales</h1>
+ <div class="who"><b>Javier Ortiz Tolentino</b> · CECyT 16 · Grupo 1TM20 · 8 de diciembre de 2026</div>
+ <div class="polaroid" style="position:absolute;right:46px;top:36px;width:420px;transform:rotate(3deg);z-index:5"><span class="tape"></span>
+   <img src="fotos/foto6.jpg" style="height:230px;object-position:50% 60%" alt="Mis 3 velas terminadas">
+   <div class="cap">¡Mis 3 velas terminadas! ✨</div></div>
+</div>
+<svg class="drips" viewBox="0 0 1056 120" preserveAspectRatio="none"><path d="M0 0 H1056 V70 L1089 70 C1074 70 1054 74 1054 83 A16 16 0 0 1 1022 83 C1022 74 1001 70 986 70 L986 70 C970 70 947 74 947 68 A16 16 0 0 1 915 68 C915 74 892 70 876 70 L876 70 C866 70 858 74 858 81.48 A15 15 0 0 1 828 81.48 C828 74 820 70 810 70 L810 70 C795 70 775 74 775 73 A16 16 0 0 1 743 73 C743 74 723 70 708 70 L708 70 C698 70 689 74 689 79.26 A15 15 0 0 1 660 79.26 C660 74 651 70 641 70 L641 70 C628 70 615 74 615 90 A16 16 0 0 1 583 90 C583 74 570 70 557 70 L557 70 C547 70 539 74 539 101.92 A14 14 0 0 1 511 101.92 C511 74 503 70 493 70 L493 70 C478 70 458 74 458 70 A16 16 0 0 1 426 70 C426 74 407 70 392 70 L392 70 C379 70 366 74 366 85 A16 16 0 0 1 334 85 C334 74 320 70 307 70 L307 70 C299 70 293 74 293 96.78 A11 11 0 0 1 270 96.78 C270 74 264 70 256 70 L256 70 C248 70 241 74 241 74.9 A12 12 0 0 1 216 74.9 C216 74 209 70 201 70 L201 70 C189 70 177 74 177 76 A16 16 0 0 1 145 76 C145 74 133 70 121 70 L121 70 C113 70 105 74 105 95.68 A12 12 0 0 1 81 95.68 C81 74 73 70 65 70 L65 70 C55 70 47 74 47 87.7 A14 14 0 0 1 18 87.7 C18 74 10 70 0 70 Z" fill="#36A46E"/><path d="M0 0 H1056 V52 L1122 52 C1106 52 1086 56 1086 84 A16 16 0 0 1 1054 84 C1054 56 1033 52 1017 52 L1017 52 C1007 52 999 56 999 61.92 A14 14 0 0 1 971 61.92 C971 56 963 52 953 52 L953 52 C940 52 924 56 924 60 A16 16 0 0 1 892 60 C892 56 876 52 863 52 L863 52 C851 52 839 56 839 76 A16 16 0 0 1 807 76 C807 56 795 52 783 52 L783 52 C770 52 757 56 757 86 A16 16 0 0 1 725 86 C725 56 712 52 699 52 L699 52 C685 52 668 56 668 81 A16 16 0 0 1 636 81 C636 56 618 52 604 52 L604 52 C594 52 586 56 586 64.92 A14 14 0 0 1 558 64.92 C558 56 550 52 540 52 L540 52 C530 52 522 56 522 87.48 A15 15 0 0 1 492 87.48 C492 56 484 52 474 52 L474 52 C458 52 436 56 436 81 A16 16 0 0 1 404 81 C404 56 382 52 366 52 L366 52 C358 52 351 56 351 55.12 A12 12 0 0 1 327 55.12 C327 56 320 52 312 52 L312 52 C298 52 283 56 283 88 A16 16 0 0 1 251 88 C251 56 236 52 222 52 L222 52 C211 52 202 56 202 81 A16 16 0 0 1 170 81 C170 56 160 52 149 52 L149 52 C136 52 123 56 123 59 A16 16 0 0 1 91 59 C91 56 78 52 65 52 L65 52 C55 52 47 56 47 89.7 A14 14 0 0 1 18 89.7 C18 56 10 52 0 52 Z" fill="#F0882A"/><path d="M0 0 H1056 V34 L1139 34 C1123 34 1102 38 1102 36 A16 16 0 0 1 1070 36 C1070 38 1048 34 1032 34 L1032 34 C1020 34 1007 38 1007 51 A16 16 0 0 1 975 51 C975 38 962 34 950 34 L950 34 C937 34 924 38 924 62 A16 16 0 0 1 892 62 C892 38 879 34 866 34 L866 34 C850 34 827 38 827 57 A16 16 0 0 1 795 57 C795 38 772 34 756 34 L756 34 C745 34 734 38 734 66 A16 16 0 0 1 702 66 C702 38 692 34 681 34 L681 34 C669 34 658 38 658 74 A16 16 0 0 1 626 74 C626 38 616 34 604 34 L604 34 C590 34 574 38 574 44 A16 16 0 0 1 542 44 C542 38 525 34 511 34 L511 34 C503 34 496 38 496 75.56 A11 11 0 0 1 474 75.56 C474 38 467 34 459 34 L459 34 C450 34 441 38 441 74.14 A14 14 0 0 1 414 74.14 C414 38 405 34 396 34 L396 34 C386 34 378 38 378 73.48 A15 15 0 0 1 348 73.48 C348 38 340 34 330 34 L330 34 C315 34 298 38 298 53 A16 16 0 0 1 266 53 C266 38 248 34 233 34 L233 34 C222 34 212 38 212 44 A16 16 0 0 1 180 44 C180 38 171 34 160 34 L160 34 C152 34 145 38 145 42.9 A12 12 0 0 1 120 42.9 C120 38 113 34 105 34 L105 34 C89 34 68 38 68 37 A16 16 0 0 1 36 37 C36 38 16 34 0 34 Z" fill="#3B7FD0"/><path d="M0 0 H1056 V16 L1100 16 C1084 16 1062 20 1062 38 A16 16 0 0 1 1030 38 C1030 20 1009 16 993 16 L993 16 C980 16 966 20 966 24 A16 16 0 0 1 934 24 C934 20 919 16 906 16 L906 16 C896 16 887 20 887 33.26 A15 15 0 0 1 858 33.26 C858 20 849 16 839 16 L839 16 C825 16 808 20 808 46 A16 16 0 0 1 776 46 C776 20 759 16 745 16 L745 16 C730 16 712 20 712 18 A16 16 0 0 1 680 18 C680 20 662 16 647 16 L647 16 C635 16 624 20 624 56 A16 16 0 0 1 592 56 C592 20 582 16 570 16 L570 16 C562 16 556 20 556 46.78 A11 11 0 0 1 533 46.78 C533 20 527 16 519 16 L519 16 C511 16 503 20 503 52.68 A12 12 0 0 1 479 52.68 C479 20 471 16 463 16 L463 16 C452 16 442 20 442 31 A16 16 0 0 1 410 31 C410 20 400 16 389 16 L389 16 C377 16 365 20 365 59 A16 16 0 0 1 333 59 C333 20 321 16 309 16 L309 16 C297 16 284 20 284 46 A16 16 0 0 1 252 46 C252 20 240 16 228 16 L228 16 C218 16 210 20 210 26.48 A15 15 0 0 1 180 26.48 C180 20 172 16 162 16 L162 16 C146 16 126 20 126 22 A16 16 0 0 1 94 22 C94 20 74 16 58 16 L58 16 C49 16 42 20 42 57.24 A13 13 0 0 1 16 57.24 C16 20 9 16 0 16 Z" fill="#7A4FCB"/></svg>
+
+<div class="body" style="margin-top:96px;padding-top:0">
+
+ <!-- 1 -->
+ <div class="note" style="transform:rotate(-0.8deg);margin-bottom:16px">
+  <div style="display:grid;grid-template-columns:230px 1fr 1fr;gap:18px;align-items:center">
+   <div class="ttl" style="color:#7A4FCB;margin:0"><span class="fn"><svg viewBox="0 0 40 52" width="40" height="52"><path d="M20 2 C32 16 38 26 34 38 C31 47 25 50 20 50 C15 50 9 47 6 38 C2 26 8 16 20 2Z" fill="#7A4FCB"/>
+<path d="M20 22 C26 30 27 36 24 42 C22 46 18 46 16 42 C13 36 14 30 20 22Z" fill="#fff" opacity=".35"/></svg><b>1</b></span>Lo que aprendí</div>
+   <p style="font-size:15px;line-height:1.4">Aprendí a hacer <b>velas de parafina en vaso</b> desde cero: derretir la cera a baño María, darle color con crayola y aroma con esencias.</p>
+   <p style="font-size:15px;line-height:1.4"><b>En casa</b> ahora hago mis propias velas para relajarme o regalar, y <b>en la escuela</b> aprendí a planear algo y terminarlo a tiempo.</p>
+  </div>
+ </div>
+
+ <!-- 2 SMART -->
+ <div class="card mo" style="position:relative;margin-bottom:16px">
+  <div class="ttl" style="color:#7A4FCB"><span class="fn"><svg viewBox="0 0 40 52" width="40" height="52"><path d="M20 2 C32 16 38 26 34 38 C31 47 25 50 20 50 C15 50 9 47 6 38 C2 26 8 16 20 2Z" fill="#7A4FCB"/>
+<path d="M20 22 C26 30 27 36 24 42 C22 46 18 46 16 42 C13 36 14 30 20 22Z" fill="#fff" opacity=".35"/></svg><b>2</b></span>Mi objetivo SMART</div>
+  <span class="stamp" style="right:26px;top:12px">¡CUMPLIDO!</span>
+  <div class="smart">
+   <div class="sl mo"><div class="L">S</div><b>Qué hice</b>3 velas de parafina en vaso, cada una de distinto color y aroma.</div>
+   <div class="sl az"><div class="L">M</div><b>Cómo lo medí</b>3 de 3 velas listas, mecha centrada, sin grietas y encienden bien.</div>
+   <div class="sl ve"><div class="L">A</div><b>Por qué era realista</b>Materiales baratos, cerca de mi casa y con tutoriales.</div>
+   <div class="sl na"><div class="L">R</div><b>Para qué me sirvió</b>Aprender algo con mis manos y ver que podría venderlas.</div>
+   <div class="sl mo"><div class="L">T</div><b>Fecha de cierre</b>Del 30 de noviembre al <b style="display:inline;font-size:13.2px">7 de diciembre de 2026</b>.</div>
+  </div>
+ </div>
+
+ <!-- 3 FODA + 4 Eisenhower -->
+ <div class="row" style="grid-template-columns:1fr 1fr">
+  <div class="card ve">
+   <div class="ttl" style="color:#36A46E"><span class="fn"><svg viewBox="0 0 40 52" width="40" height="52"><path d="M20 2 C32 16 38 26 34 38 C31 47 25 50 20 50 C15 50 9 47 6 38 C2 26 8 16 20 2Z" fill="#36A46E"/>
+<path d="M20 22 C26 30 27 36 24 42 C22 46 18 46 16 42 C13 36 14 30 20 22Z" fill="#fff" opacity=".35"/></svg><b>3</b></span>Mi FODA</div>
+   <div class="eis" style="gap:14px 10px;margin-top:10px">
+    <div class="jar mo"><b>Fortalezas</b>Creatividad para combinar colores. Aprendo rápido con tutoriales.</div>
+    <div class="jar az"><b>Oportunidades</b>Materiales baratos. Diciembre es temporada de regalos.</div>
+    <div class="jar na"><b>Debilidades</b>Me distraigo con el celular. Me desespera el secado.</div>
+    <div class="jar ve"><b>Amenazas</b>Quemarme con la cera. Semana de exámenes.</div>
+   </div>
+   <p style="font-size:13.3px;line-height:1.32;margin-top:9px"><b style="color:#F0882A">Habilidad blanda a prueba:</b> paciencia y tolerancia a la frustración.<br>
+   <b style="color:#F0882A">Factor real de mi entorno:</b> compartir la cocina y tener poco tiempo.</p>
+  </div>
+  <div class="card na">
+   <div class="ttl" style="color:#F0882A"><span class="fn"><svg viewBox="0 0 40 52" width="40" height="52"><path d="M20 2 C32 16 38 26 34 38 C31 47 25 50 20 50 C15 50 9 47 6 38 C2 26 8 16 20 2Z" fill="#F0882A"/>
+<path d="M20 22 C26 30 27 36 24 42 C22 46 18 46 16 42 C13 36 14 30 20 22Z" fill="#fff" opacity=".35"/></svg><b>4</b></span>Matriz de Eisenhower</div>
+   <div class="eis">
+    <div class="eq mo"><b>🔥 Hacer ahora</b>Comprar parafina, esencias y vasos. Hacer las 3 velas antes del sábado.</div>
+    <div class="eq az"><b>📅 Programar</b>Decorar las velas con flores y ramitas. Tomar fotos del proceso.</div>
+    <div class="eq ve"><b>🤝 Delegar</b>Que mi mamá me acompañe a comprar y mi hermano tome fotos.</div>
+    <div class="eq" style="--c:#8a8499"><b>🗑 Eliminar</b>Redes sociales mientras trabajo. Adornos caros que no hacían falta.</div>
+   </div>
+  </div>
+ </div>
+
+ <!-- 5 Cronograma -->
+ <div class="card az" style="margin-bottom:16px;padding-bottom:10px">
+  <div class="ttl" style="color:#3B7FD0"><span class="fn"><svg viewBox="0 0 40 52" width="40" height="52"><path d="M20 2 C32 16 38 26 34 38 C31 47 25 50 20 50 C15 50 9 47 6 38 C2 26 8 16 20 2Z" fill="#3B7FD0"/>
+<path d="M20 22 C26 30 27 36 24 42 C22 46 18 46 16 42 C13 36 14 30 20 22Z" fill="#fff" opacity=".35"/></svg><b>5</b></span>Cronograma <span class="h" style="font-size:24px;color:#6b6688;font-weight:700;margin-left:6px">mientras mis velas se consumían…</span></div>
+  <div class="melt"><div class="d mo"><svg viewBox="0 0 100 140" width="66" height="92" aria-hidden="true"><defs>
+<linearGradient id="w0" x1="0" y1="0" x2="0" y2="1"><stop offset="0.0%" stop-color="#3B7FD0"/><stop offset="50.0%" stop-color="#3B7FD0"/><stop offset="50.0%" stop-color="#4a2e9a"/><stop offset="100.0%" stop-color="#4a2e9a"/></linearGradient>
+<radialGradient id="g0"><stop offset="0" stop-color="#FFD66B" stop-opacity=".85"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<g transform="translate(0 0.0)"><ellipse cx="50" cy="26" rx="22" ry="26" fill="url(#g0)"/>
+<path d="M50 6 C60 20 62 30 50 42 C38 30 40 20 50 6Z" fill="#FFB224"/><path d="M50 20 C55 28 55 34 50 40 C45 34 45 28 50 20Z" fill="#FFF4C8"/>
+<rect x="49" y="40" width="2.2" height="18" rx="1" fill="#4b3a2a"/></g>
+<path d="M20.6 60.0 L79.4 60.0 L77.6 130 Q77.4 133.5 74 133.5 L26 133.5 Q22.6 133.5 22.4 130 Z" fill="url(#w0)"/>
+<ellipse cx="50" cy="60.0" rx="28.8" ry="4.6" fill="#3B7FD0"/><ellipse cx="50" cy="60.0" rx="28.8" ry="4.6" fill="#fff" opacity=".3"/>
+<path d="M17 49 L83 49 L79 132 Q78.8 137 74 137 L26 137 Q21.2 137 21 132 Z" fill="#fff" fill-opacity=".18" stroke="#B9C6D8" stroke-width="2.4"/>
+<path d="M27 64 L29.5 126" stroke="#fff" stroke-opacity=".6" stroke-width="4" stroke-linecap="round"/>
+</svg><b>Lun 30 nov</b>Investigué y definí mi objetivo</div><div class="d mo"><svg viewBox="0 0 100 140" width="66" height="92" aria-hidden="true"><defs>
+<linearGradient id="w1" x1="0" y1="0" x2="0" y2="1"><stop offset="0.0%" stop-color="#3B7FD0"/><stop offset="50.0%" stop-color="#3B7FD0"/><stop offset="50.0%" stop-color="#4a2e9a"/><stop offset="100.0%" stop-color="#4a2e9a"/></linearGradient>
+<radialGradient id="g1"><stop offset="0" stop-color="#FFD66B" stop-opacity=".85"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<g transform="translate(0 7.3)"><ellipse cx="50" cy="26" rx="22" ry="26" fill="url(#g1)"/>
+<path d="M50 6 C60 20 62 30 50 42 C38 30 40 20 50 6Z" fill="#FFB224"/><path d="M50 20 C55 28 55 34 50 40 C45 34 45 28 50 20Z" fill="#FFF4C8"/>
+<rect x="49" y="40" width="2.2" height="18" rx="1" fill="#4b3a2a"/></g>
+<path d="M20.6 67.3 L79.4 67.3 L77.6 130 Q77.4 133.5 74 133.5 L26 133.5 Q22.6 133.5 22.4 130 Z" fill="url(#w1)"/>
+<ellipse cx="50" cy="67.3" rx="28.8" ry="4.6" fill="#3B7FD0"/><ellipse cx="50" cy="67.3" rx="28.8" ry="4.6" fill="#fff" opacity=".3"/>
+<path d="M17 49 L83 49 L79 132 Q78.8 137 74 137 L26 137 Q21.2 137 21 132 Z" fill="#fff" fill-opacity=".18" stroke="#B9C6D8" stroke-width="2.4"/>
+<path d="M27 64 L29.5 126" stroke="#fff" stroke-opacity=".6" stroke-width="4" stroke-linecap="round"/>
+</svg><b>Mar 1 dic</b>Compré los materiales</div><div class="d az"><svg viewBox="0 0 100 140" width="66" height="92" aria-hidden="true"><defs>
+<linearGradient id="w2" x1="0" y1="0" x2="0" y2="1"><stop offset="0.0%" stop-color="#3B7FD0"/><stop offset="50.0%" stop-color="#3B7FD0"/><stop offset="50.0%" stop-color="#4a2e9a"/><stop offset="100.0%" stop-color="#4a2e9a"/></linearGradient>
+<radialGradient id="g2"><stop offset="0" stop-color="#FFD66B" stop-opacity=".85"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<g transform="translate(0 14.7)"><ellipse cx="50" cy="26" rx="22" ry="26" fill="url(#g2)"/>
+<path d="M50 6 C60 20 62 30 50 42 C38 30 40 20 50 6Z" fill="#FFB224"/><path d="M50 20 C55 28 55 34 50 40 C45 34 45 28 50 20Z" fill="#FFF4C8"/>
+<rect x="49" y="40" width="2.2" height="18" rx="1" fill="#4b3a2a"/></g>
+<path d="M20.6 74.7 L79.4 74.7 L77.6 130 Q77.4 133.5 74 133.5 L26 133.5 Q22.6 133.5 22.4 130 Z" fill="url(#w2)"/>
+<ellipse cx="50" cy="74.7" rx="28.8" ry="4.6" fill="#3B7FD0"/><ellipse cx="50" cy="74.7" rx="28.8" ry="4.6" fill="#fff" opacity=".3"/>
+<path d="M17 49 L83 49 L79 132 Q78.8 137 74 137 L26 137 Q21.2 137 21 132 Z" fill="#fff" fill-opacity=".18" stroke="#B9C6D8" stroke-width="2.4"/>
+<path d="M27 64 L29.5 126" stroke="#fff" stroke-opacity=".6" stroke-width="4" stroke-linecap="round"/>
+</svg><b>Mié 2 dic</b>Preparé vasos y mechas</div><div class="d az"><svg viewBox="0 0 100 140" width="66" height="92" aria-hidden="true"><defs>
+<linearGradient id="w3" x1="0" y1="0" x2="0" y2="1"><stop offset="0.0%" stop-color="#3B7FD0"/><stop offset="50.0%" stop-color="#3B7FD0"/><stop offset="50.0%" stop-color="#4a2e9a"/><stop offset="100.0%" stop-color="#4a2e9a"/></linearGradient>
+<radialGradient id="g3"><stop offset="0" stop-color="#FFD66B" stop-opacity=".85"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<g transform="translate(0 22.1)"><ellipse cx="50" cy="26" rx="22" ry="26" fill="url(#g3)"/>
+<path d="M50 6 C60 20 62 30 50 42 C38 30 40 20 50 6Z" fill="#FFB224"/><path d="M50 20 C55 28 55 34 50 40 C45 34 45 28 50 20Z" fill="#FFF4C8"/>
+<rect x="49" y="40" width="2.2" height="18" rx="1" fill="#4b3a2a"/></g>
+<path d="M20.6 82.1 L79.4 82.1 L77.6 130 Q77.4 133.5 74 133.5 L26 133.5 Q22.6 133.5 22.4 130 Z" fill="url(#w3)"/>
+<ellipse cx="50" cy="82.1" rx="28.8" ry="4.6" fill="#3B7FD0"/><ellipse cx="50" cy="82.1" rx="28.8" ry="4.6" fill="#fff" opacity=".3"/>
+<path d="M17 49 L83 49 L79 132 Q78.8 137 74 137 L26 137 Q21.2 137 21 132 Z" fill="#fff" fill-opacity=".18" stroke="#B9C6D8" stroke-width="2.4"/>
+<path d="M27 64 L29.5 126" stroke="#fff" stroke-opacity=".6" stroke-width="4" stroke-linecap="round"/>
+</svg><b>Jue 3 dic</b>Vela azul con morado</div><div class="d na"><svg viewBox="0 0 100 140" width="66" height="92" aria-hidden="true"><defs>
+<linearGradient id="w4" x1="0" y1="0" x2="0" y2="1"><stop offset="0.0%" stop-color="#F0882A"/><stop offset="50.0%" stop-color="#F0882A"/><stop offset="50.0%" stop-color="#C9471C"/><stop offset="100.0%" stop-color="#C9471C"/></linearGradient>
+<radialGradient id="g4"><stop offset="0" stop-color="#FFD66B" stop-opacity=".85"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<g transform="translate(0 29.4)"><ellipse cx="50" cy="26" rx="22" ry="26" fill="url(#g4)"/>
+<path d="M50 6 C60 20 62 30 50 42 C38 30 40 20 50 6Z" fill="#FFB224"/><path d="M50 20 C55 28 55 34 50 40 C45 34 45 28 50 20Z" fill="#FFF4C8"/>
+<rect x="49" y="40" width="2.2" height="18" rx="1" fill="#4b3a2a"/></g>
+<path d="M20.6 89.4 L79.4 89.4 L77.6 130 Q77.4 133.5 74 133.5 L26 133.5 Q22.6 133.5 22.4 130 Z" fill="url(#w4)"/>
+<ellipse cx="50" cy="89.4" rx="28.8" ry="4.6" fill="#F0882A"/><ellipse cx="50" cy="89.4" rx="28.8" ry="4.6" fill="#fff" opacity=".3"/>
+<path d="M17 49 L83 49 L79 132 Q78.8 137 74 137 L26 137 Q21.2 137 21 132 Z" fill="#fff" fill-opacity=".18" stroke="#B9C6D8" stroke-width="2.4"/>
+<path d="M27 64 L29.5 126" stroke="#fff" stroke-opacity=".6" stroke-width="4" stroke-linecap="round"/>
+</svg><b>Vie 4 dic</b>Corregí la 1ª y hice la naranja</div><div class="d ve"><svg viewBox="0 0 100 140" width="66" height="92" aria-hidden="true"><defs>
+<linearGradient id="w5" x1="0" y1="0" x2="0" y2="1"><stop offset="0.0%" stop-color="#F0882A"/><stop offset="50.0%" stop-color="#F0882A"/><stop offset="50.0%" stop-color="#C9471C"/><stop offset="100.0%" stop-color="#C9471C"/></linearGradient>
+<radialGradient id="g5"><stop offset="0" stop-color="#FFD66B" stop-opacity=".85"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<g transform="translate(0 36.8)"><ellipse cx="50" cy="26" rx="22" ry="26" fill="url(#g5)"/>
+<path d="M50 6 C60 20 62 30 50 42 C38 30 40 20 50 6Z" fill="#FFB224"/><path d="M50 20 C55 28 55 34 50 40 C45 34 45 28 50 20Z" fill="#FFF4C8"/>
+<rect x="49" y="40" width="2.2" height="18" rx="1" fill="#4b3a2a"/></g>
+<path d="M20.6 96.8 L79.4 96.8 L77.6 130 Q77.4 133.5 74 133.5 L26 133.5 Q22.6 133.5 22.4 130 Z" fill="url(#w5)"/>
+<ellipse cx="50" cy="96.8" rx="28.8" ry="4.6" fill="#F0882A"/><ellipse cx="50" cy="96.8" rx="28.8" ry="4.6" fill="#fff" opacity=".3"/>
+<path d="M17 49 L83 49 L79 132 Q78.8 137 74 137 L26 137 Q21.2 137 21 132 Z" fill="#fff" fill-opacity=".18" stroke="#B9C6D8" stroke-width="2.4"/>
+<path d="M27 64 L29.5 126" stroke="#fff" stroke-opacity=".6" stroke-width="4" stroke-linecap="round"/>
+</svg><b>Sáb 5 dic</b>Vela verde</div><div class="d ve"><svg viewBox="0 0 100 140" width="66" height="92" aria-hidden="true"><defs>
+<linearGradient id="w6" x1="0" y1="0" x2="0" y2="1"><stop offset="0.0%" stop-color="#36A46E"/><stop offset="100.0%" stop-color="#36A46E"/></linearGradient>
+<radialGradient id="g6"><stop offset="0" stop-color="#FFD66B" stop-opacity=".85"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<g transform="translate(0 44.1)"><ellipse cx="50" cy="26" rx="22" ry="26" fill="url(#g6)"/>
+<path d="M50 6 C60 20 62 30 50 42 C38 30 40 20 50 6Z" fill="#FFB224"/><path d="M50 20 C55 28 55 34 50 40 C45 34 45 28 50 20Z" fill="#FFF4C8"/>
+<rect x="49" y="40" width="2.2" height="18" rx="1" fill="#4b3a2a"/></g>
+<path d="M20.6 104.1 L79.4 104.1 L77.6 130 Q77.4 133.5 74 133.5 L26 133.5 Q22.6 133.5 22.4 130 Z" fill="url(#w6)"/>
+<ellipse cx="50" cy="104.1" rx="28.8" ry="4.6" fill="#36A46E"/><ellipse cx="50" cy="104.1" rx="28.8" ry="4.6" fill="#fff" opacity=".3"/>
+<path d="M17 49 L83 49 L79 132 Q78.8 137 74 137 L26 137 Q21.2 137 21 132 Z" fill="#fff" fill-opacity=".18" stroke="#B9C6D8" stroke-width="2.4"/>
+<path d="M27 64 L29.5 126" stroke="#fff" stroke-opacity=".6" stroke-width="4" stroke-linecap="round"/>
+</svg><b>Dom 6 dic</b>Secado y decoración</div><div class="d na"><svg viewBox="0 0 100 140" width="66" height="92" aria-hidden="true"><defs>
+<linearGradient id="w7" x1="0" y1="0" x2="0" y2="1"><stop offset="0.0%" stop-color="#36A46E"/><stop offset="100.0%" stop-color="#36A46E"/></linearGradient>
+<radialGradient id="g7"><stop offset="0" stop-color="#FFD66B" stop-opacity=".85"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<g transform="translate(0 51.5)"><ellipse cx="50" cy="26" rx="22" ry="26" fill="url(#g7)"/>
+<path d="M50 6 C60 20 62 30 50 42 C38 30 40 20 50 6Z" fill="#FFB224"/><path d="M50 20 C55 28 55 34 50 40 C45 34 45 28 50 20Z" fill="#FFF4C8"/>
+<rect x="49" y="40" width="2.2" height="18" rx="1" fill="#4b3a2a"/></g>
+<path d="M20.6 111.5 L79.4 111.5 L77.6 130 Q77.4 133.5 74 133.5 L26 133.5 Q22.6 133.5 22.4 130 Z" fill="url(#w7)"/>
+<ellipse cx="50" cy="111.5" rx="28.8" ry="4.6" fill="#36A46E"/><ellipse cx="50" cy="111.5" rx="28.8" ry="4.6" fill="#fff" opacity=".3"/>
+<path d="M17 49 L83 49 L79 132 Q78.8 137 74 137 L26 137 Q21.2 137 21 132 Z" fill="#fff" fill-opacity=".18" stroke="#B9C6D8" stroke-width="2.4"/>
+<path d="M27 64 L29.5 126" stroke="#fff" stroke-opacity=".6" stroke-width="4" stroke-linecap="round"/>
+</svg><b>Lun 7 dic</b>Armé mi infografía</div></div>
+ </div>
+
+ <!-- 6 evidencia + 7 + 8 -->
+ <div class="row" style="grid-template-columns:0.78fr 1fr 1fr;align-items:start">
+  <div class="polaroid" style="transform:rotate(-3deg);margin-top:8px"><span class="tape"></span>
+   <img src="fotos/foto4.jpg" style="height:185px;object-position:50% 65%" alt="Agregando esencia a la cera">
+   <div class="cap" style="font-size:21px"><b style="color:#3B7FD0">6 ·</b> Proceso: le pongo esencia</div></div>
+  <div class="card ve">
+   <div class="ttl" style="color:#36A46E;font-size:22px"><span class="fn"><svg viewBox="0 0 40 52" width="40" height="52"><path d="M20 2 C32 16 38 26 34 38 C31 47 25 50 20 50 C15 50 9 47 6 38 C2 26 8 16 20 2Z" fill="#36A46E"/>
+<path d="M20 22 C26 30 27 36 24 42 C22 46 18 46 16 42 C13 36 14 30 20 22Z" fill="#fff" opacity=".35"/></svg><b>7</b></span>Ventajas y desventajas</div>
+   <ul class="l">
+    <li><span style="color:#36A46E"><svg viewBox="0 0 24 24" class="ic"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="M7 12.5l3.2 3.2L17.5 8.5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Es barato y relaja.</li>
+    <li><span style="color:#36A46E"><svg viewBox="0 0 24 24" class="ic"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="M7 12.5l3.2 3.2L17.5 8.5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Se puede regalar o vender.</li>
+    <li><span style="color:#36A46E"><svg viewBox="0 0 24 24" class="ic"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="M7 12.5l3.2 3.2L17.5 8.5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Cada vela queda única.</li>
+    <li><span style="color:#d23b5a"><svg viewBox="0 0 24 24" class="ic"><path d="M12 2 C17 9 19 13 19 16 A7 7 0 0 1 5 16 C5 13 7 9 12 2Z" fill="currentColor"/><rect x="8" y="14" width="8" height="2.4" rx="1.2" fill="#fff"/></svg></span>Riesgo de quemaduras.</li>
+    <li><span style="color:#d23b5a"><svg viewBox="0 0 24 24" class="ic"><path d="M12 2 C17 9 19 13 19 16 A7 7 0 0 1 5 16 C5 13 7 9 12 2Z" fill="currentColor"/><rect x="8" y="14" width="8" height="2.4" rx="1.2" fill="#fff"/></svg></span>La crayola puede tapar la mecha.</li>
+    <li><span style="color:#d23b5a"><svg viewBox="0 0 24 24" class="ic"><path d="M12 2 C17 9 19 13 19 16 A7 7 0 0 1 5 16 C5 13 7 9 12 2Z" fill="currentColor"/><rect x="8" y="14" width="8" height="2.4" rx="1.2" fill="#fff"/></svg></span>El secado tarda horas.</li>
+   </ul>
+  </div>
+  <div class="note" style="transform:rotate(2deg);background:#FFE1C4">
+   <div class="ttl" style="color:#F0882A;font-size:22px"><span class="fn"><svg viewBox="0 0 40 52" width="40" height="52"><path d="M20 2 C32 16 38 26 34 38 C31 47 25 50 20 50 C15 50 9 47 6 38 C2 26 8 16 20 2Z" fill="#F0882A"/>
+<path d="M20 22 C26 30 27 36 24 42 C22 46 18 46 16 42 C13 36 14 30 20 22Z" fill="#fff" opacity=".35"/></svg><b>8</b></span>Mi reto y mejora</div>
+   <p style="font-size:14px;line-height:1.36"><b>Reto:</b> mi primera vela se hundió alrededor de la mecha y quedó un hoyo. Lo rellené derritiendo un poco más de cera.</p>
+   <p style="font-size:14px;line-height:1.36;margin-top:6px"><b>Mejora:</b> la próxima vez usaré termómetro de cocina y colorante para velas en lugar de crayola.</p>
+  </div>
+ </div>
+
+ <div style="text-align:center;margin:-10px 0 2px"><span class="h" style="font-size:34px;font-weight:700;color:#7A4FCB">“Pequeñas luces, grandes momentos”</span></div>
+ <div class="src"><b>Fuentes:</b> Consumer.es. (s. f.). <i>Cómo hacer velas artesanales</i>. · Idealista. (2025). <i>¿Cómo hacer velas caseras? Guía completa con el paso a paso</i>. ·
+ Tiendanube. (s. f.). <i>Cómo hacer velas caseras: guía paso a paso</i>. · Asana. (s. f.). <i>Matriz de Eisenhower: cómo priorizar tu lista de tareas pendientes</i>. · UNAM, Unidad de Apoyo para el Aprendizaje. (s. f.). <i>FODA</i>.</div>
+</div>
+</div></body></html>
