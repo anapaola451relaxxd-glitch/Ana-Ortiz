@@ -49,7 +49,7 @@ def vela(layers, ribbon=NA, w=90, lit=True):
 
 V1 = lambda w=90, **k: vela([AZ, MO], ribbon=NA, w=w, **k)   # relajante: azul + morado, lavanda
 V2 = lambda w=90, **k: vela([NA], ribbon=VE, w=w, **k)        # energizante: naranja
-V3 = lambda w=90, **k: vela([VE], ribbon=MO, w=w, **k)        # refrescante: verde, menta
+V3 = lambda w=90, **k: vela([VE], ribbon=MO, w=w, **k)        # navideña: verde, pino
 
 def sparkles(spots):
     out = ""
@@ -187,7 +187,7 @@ info = f"""<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><title>Inf
   <h2><span class="num">4</span>Matriz de Eisenhower</h2>
   <div class="q4">
    <div class="q mo"><b>Hacer ahora</b>Comprar parafina, mechas, esencias y vasos. Hacer las 3 velas antes del sábado.</div>
-   <div class="q az"><b>Programar</b>Decorar los vasos con listón. Tomar fotos de todo el proceso.</div>
+   <div class="q az"><b>Programar</b>Decorar las velas con flores y ramitas. Tomar fotos de todo el proceso.</div>
    <div class="q ve"><b>Delegar</b>Pedirle a mi mamá que me acompañe a comprar. Pedirle a mi hermano que tome fotos.</div>
    <div class="q na"><b>Eliminar</b>Ver redes sociales mientras trabajo. Comprar adornos caros que no hacían falta.</div>
   </div>
@@ -210,10 +210,10 @@ info = f"""<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><title>Inf
  <section class="card az full">
   <h2><span class="num">6</span>Evidencias</h2>
   <div class="ev">
-   <div><div class="ph">{ICON["cam"]}Pega aquí tu foto del proceso</div>
-    <p class="cap"><b>Proceso:</b> derritiendo la parafina a baño María junto con la crayola para darle color.</p></div>
-   <div><div class="ph">{ICON["cam"]}Pega aquí tu foto final</div>
-    <p class="cap"><b>Resultado:</b> mis 3 velas terminadas: azul con morado (lavanda), naranja (naranja dulce) y verde (menta).</p></div>
+   <div><img src="fotos/foto4.jpg" style="width:100%;height:150px;object-fit:cover;border-radius:14px;display:block;object-position:50% 70%" alt="">
+    <p class="cap"><b>Proceso:</b> agregando gotas de esencia a la cera morada, ya derretida con crayola.</p></div>
+   <div><img src="fotos/foto6.jpg" style="width:100%;height:150px;object-fit:cover;border-radius:14px;display:block;object-position:50% 55%" alt="">
+    <p class="cap"><b>Resultado:</b> mis 3 velas terminadas y decoradas: naranja (naranja dulce), azul con morado (lavanda) y verde (pino).</p></div>
   </div>
  </section>
 
@@ -316,7 +316,7 @@ pages.append(f"""<div class="page" style="padding:0">
    <div class="f" style="font-size:66px;font-weight:700;line-height:1;background:linear-gradient(90deg,{MO},{AZ},{VE},{NA});-webkit-background-clip:text;background-clip:text;color:transparent">Velas artesanales</div>
    <div class="f" style="font-size:20px;color:#6b6688;margin-top:6px;font-weight:500">de parafina en vaso · hechas a mano</div>
  </div>
- <div style="position:absolute;left:430px;top:170px;display:flex;align-items:flex-end;gap:14px">{V2(150)}{V1(200)}{V3(150)}</div>
+ <div style="position:absolute;left:430px;top:200px;width:440px;transform:rotate(2deg);background:#fff;padding:10px;border-radius:18px;box-shadow:0 8px 22px rgba(60,40,110,.25)"><img src="fotos/foto6.jpg" style="width:100%;height:290px;object-fit:cover;border-radius:14px;display:block;object-position:50% 60%" alt=""></div>
  <div style="position:absolute;right:50px;top:440px;transform:rotate(-3deg);background:{VEc};border:3px solid {VE};border-radius:16px;padding:10px 26px 14px;box-shadow:0 6px 0 #bfe6cf">
    <div class="hand" style="font-size:44px;line-height:.95;color:{TINTA};text-align:center">Crea<br>Enciende<br>Brilla</div>
  </div>
@@ -340,9 +340,9 @@ def row(n, tipo, cls, desc, ej, v):
 page("Velas artesanales", f"""
 <div style="text-align:center;font-family:'Fredoka';font-weight:600;color:{NA};font-size:19px;margin:-8px 0 6px;position:relative;z-index:1">Ejemplo del proyecto</div>
 <table class="tbl mo"><tr><th>Tipo de vela</th><th>Descripción</th><th>Mi vela</th></tr>
-{row(1,"Relajante","az","Vela con aroma a lavanda que ayuda a calmarse y descansar mejor, ideal para la noche.","Azul con morado, en capas, aroma a lavanda.",V1(66))}
-{row(2,"Energizante","na","Vela de olor cítrico que da sensación de frescura y ánimo, buena para estudiar.","Naranja, con esencia de naranja dulce.",V2(66))}
-{row(3,"Refrescante","ve","Vela de aroma a menta que deja el cuarto con olor a limpio y se siente fresca.","Verde, con esencia de menta.",V3(66))}
+{row(1,"Relajante","az","Vela con aroma a lavanda que ayuda a calmarse y descansar mejor, ideal para la noche.","Azul con morado en capas, lavanda y una flor blanca.",V1(66))}
+{row(2,"Energizante","na","Vela de olor cítrico que da sensación de frescura y ánimo, buena para estudiar.","Naranja en dos tonos, naranja dulce y hojas de cactus.",V2(66))}
+{row(3,"Navideña","ve","Vela con aroma a pino que llena la casa de ambiente de diciembre, perfecta para regalar.","Verde, aroma a pino, con ramita y frutos rojos.",V3(66))}
 </table>""", ribbon="Las velas son color, aroma y calma en un solo vaso")
 
 # 3. PERFIL PERSONAL --------------------------------------------------
@@ -379,7 +379,7 @@ page("Paso 3 · Define tu objetivo", f"""
 p4 = [("1. Investigar cómo se hacen las velas de parafina.","Entender el proceso y las medidas de seguridad.","Ver tutoriales en español y leer guías confiables."),
       ("2. Conseguir todos los materiales.","Tener todo listo antes de empezar.","Hacer una lista con precios y comprar en una sola salida."),
       ("3. Elaborar 3 velas de distinto color y aroma.","Lograr velas parejas y sin grietas.","Hacer primero una vela de prueba y corregir errores."),
-      ("4. Presentar mi producto final.","Entregar velas bonitas y bien presentadas.","Decorar los vasos con listón y tomar buenas fotos.")]
+      ("4. Presentar mi producto final.","Entregar velas bonitas y bien presentadas.","Decorar las velas con flores artificiales y tomar buenas fotos.")]
 def colp(title, cls, k):
     return f'<div><div class="pill {cls}">{title}</div>' + "".join(f'<div class="cell {cls}"><span>{r[k]}</span></div>' for r in p4) + "</div>"
 page("Paso 4 · Metas y estrategias", f'<div class="cols" style="grid-template-columns:repeat(3,1fr)">{colp("Metas","mo",0)}{colp("Objetivos","az",1)}{colp("Estrategias","ve",2)}</div>',
@@ -418,8 +418,8 @@ crono = [("Lun 30 nov","Investigación y plan","Vi tutoriales, definí mi objeti
          ("Mié 2 dic","Preparación","Lavé los vasos, pegué las mechas al fondo y rallé las crayolas.","az"),
          ("Jue 3 dic","Vela 1: azul y morado","Primera vela en dos capas con lavanda. Se hundió alrededor de la mecha.","az"),
          ("Vie 4 dic","Corrección y vela 2","Rellené el hoyo de la primera vela e hice la vela naranja.","na"),
-         ("Sáb 5 dic","Vela 3: verde","Hice la vela de menta, ya sin errores.","ve"),
-         ("Dom 6 dic","Secado y detalles","Corté las mechas, limpié los vasos, puse listones y tomé fotos.","ve"),
+         ("Sáb 5 dic","Vela 3: verde","Hice la vela verde de pino, ya sin errores.","ve"),
+         ("Dom 6 dic","Secado y detalles","Corté las mechas, limpié los vasos, las decoré y tomé fotos.","ve"),
          ("Lun 7 dic","Entrega final","Armé la infografía y este archivo, y revisé la lista de cotejo.","na")]
 cr = "".join(f'''<div class="{c}" style="display:grid;grid-template-columns:140px 225px 1fr 76px;align-items:center;gap:12px;background:#fff;border:2px solid var(--cc);border-left:10px solid var(--c);border-radius:14px;padding:11px 16px;margin-bottom:9px">
   <span class="f" style="font-weight:600;color:var(--c);font-size:19px">{d}</span><b style="font-size:17px">{a}</b><span style="font-size:16px;line-height:1.25">{t}</span>
@@ -436,22 +436,22 @@ page("Matriz de Eisenhower", f"""
  <div class="f" style="writing-mode:vertical-rl;transform:rotate(180deg);text-align:center;font-weight:600;color:{MO};font-size:17px;letter-spacing:1px">Urgencia baja － &nbsp;&nbsp;&nbsp;&nbsp; ＋ Urgencia alta</div>
  <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
   {quad("mo","1. Urgente e importante","Hacer ahora",["Comprar parafina, mechas, esencias y vasos.","Preparar la cocina con medidas de seguridad.","Hacer las 3 velas antes del sábado."])}
-  {quad("az","2. No urgente e importante","Programar",["Decorar los vasos con listón.","Tomar fotos de cada paso del proceso.","Armar mi infografía el lunes."])}
+  {quad("az","2. No urgente e importante","Programar",["Decorar las velas con flores y ramitas.","Tomar fotos de cada paso del proceso.","Armar mi infografía el lunes."])}
   {quad("ve","3. Urgente y no importante","Delegar",["Pedirle a mi mamá que me acompañe a comprar.","Pedirle a mi hermano que tome algunas fotos.","Preguntarle a mi familia qué aroma le gusta más."])}
   {quad("na","4. No urgente y no importante","Eliminar",["Ver redes sociales mientras trabajo.","Hacer diseños muy complicados con moldes.","Comprar adornos caros que no hacían falta."])}
  </div>
 </div>""", ribbon=None)
 
 # 10-11. PROCEDIMIENTO -----------------------------------------------
-steps = [("Ingredientes","mo","Reuní todo antes de empezar: parafina, mechas con base, crayolas, esencias de lavanda, naranja y menta, y 3 vasos de vidrio."),
+steps = [("Ingredientes","mo","Reuní todo antes de empezar: parafina en hojuelas, esencias aromáticas, vasos de vidrio, mecha de algodón y flores artificiales para decorar."),
          ("Baño María de la cera","az","Puse la parafina en un recipiente dentro de una olla con agua caliente. Nunca directo al fuego, porque es inflamable."),
-         ("Derretir la crayola","na","Con la cera ya líquida, agregué pedacitos de crayola sin papel y moví hasta que el color quedó parejo."),
-         ("Poner esencia","ve","Apagué el fuego, esperé a que bajara un poco la temperatura y agregué unas gotas de esencia. Luego vacié en los vasos."),
+         ("Derretir la crayola","na","Le quité el papel a las crayolas y, con la cera ya líquida, agregué pedacitos y moví hasta que el color quedó parejo."),
+         ("Poner esencia","ve","Apagué el fuego, esperé a que bajara un poco la temperatura y agregué unas gotas de esencia, moviendo con un palito. Luego vacié en los vasos."),
          ("Secado","az","Dejé reposar las velas varias horas a temperatura ambiente, sin moverlas ni meterlas al refri para que no se agrietaran."),
-         ("3 velas listas","mo","Corté la mecha a 1 cm, limpié los vasos y les puse un listón. ¡Por fin quedaron listas mis 3 velas!")]
+         ("3 velas listas","mo","Corté la mecha, limpié los vasos y decoré cada una: cactus a la naranja, una flor a la azul y pino con frutos rojos a la verde.")]
 def st(k):
     t, c, d = steps[k]
-    return f'<div class="step {c}"><div class="ph">{ICON["cam"]}Pega aquí tu foto</div><h3><span class="n">{k+1}</span>{t}</h3><p>{d}</p></div>'
+    return f'<div class="step {c}"><img src="fotos/foto{k+1}.jpg" style="width:100%;height:330px;object-fit:cover;border-radius:14px;display:block" alt=""><h3><span class="n">{k+1}</span>{t}</h3><p>{d}</p></div>'
 for part, rng in ((1, range(0, 3)), (2, range(3, 6))):
     page(f"Procedimiento de mis velas · parte {part}", f'<div class="cols" style="grid-template-columns:repeat(3,1fr);padding:0 22px">{"".join(st(k) for k in rng)}</div>', deco=True)
 
