@@ -77,7 +77,7 @@ const doodles = {
   await shot("fondo", background(), false);
   await shot("titulo", mainTitle());
   const secs = [[1, "Lo que aprendí", "mo"], [2, "Objetivo SMART", "az"], [3, "Mi FODA", "ve"], [4, "Cronograma", "na"],
-                [5, "Matriz de Eisenhower", "mo"], [6, "Evidencias", "az"], [7, "Ventajas y desventajas", "ve"], [8, "Reto y mejora", "na"]];
+                [5, "Matriz de Eisenhower", "mo"], [6, "Ventajas y desventajas", "ve"], [7, "Reto y mejora", "na"]];
   for (const [n, t, k] of secs) await shot(`sec${n}`, sectionTitle(n, t, k));
   for (const k of Object.keys(C)) await shot(`washi_${k}`, washi(k));
   for (const [k, f] of Object.entries(doodles)) for (const [ck, [, strong]] of Object.entries(C)) {
@@ -85,10 +85,8 @@ const doodles = {
     await shot(`d_${k}_${ck}`, page(`<div id="a" style="display:inline-block;line-height:0">${html}</div>`));
   }
   const hw = (t, color, px) => page(`<div id="a" class="c" style="display:inline-block;padding:4px 10px;font-size:${px}px;color:${color};white-space:nowrap;line-height:1.15">${t}</div>`);
-  await shot("hw_frase", hw("“Pequeñas luces, grandes momentos”", C.mo[1], 92));
-  await shot("hw_cap_final", hw("¡mis 3 velas listas! ✨", "#3A3550", 84));
-  await shot("hw_cap_esencia", hw("le pongo esencia ♡", "#3A3550", 70));
-  await shot("hw_cap_bano", hw("baño María", "#3A3550", 70));
+  await shot("hw_frase", hw("mi semana haciendo velas ♡", C.mo[1], 92));
+  await shot("hw_cap_final", hw("¡mis 3 velas!", "#3A3550", 84));
   await shot("hw_cumplido", page(`<div id="a" class="c" style="display:inline-block;padding:2px 22px;font-size:70px;color:#2F9A63;border:6px solid #2F9A63;border-radius:16px;background:#ffffffcc">¡cumplido! ✓</div>`));
   await b.close(); console.log("assets ok");
 })();

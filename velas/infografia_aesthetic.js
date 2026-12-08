@@ -54,27 +54,28 @@ async function dims(file) { const m = await sharp(file).metadata(); return [m.wi
   await img("hw_frase", 0.62, 3.2, 0.42, { objectName: "Frase" });
   await polaroid(6, "hw_cap_final", 6.15, 0.6, 4.3, 3.05, 3, "Polaroid velas terminadas");
   await img("washi_mo", 7.5, 0.42, 0.42, { rotate: -5 });
+  T("Evidencia: mis 3 velas terminadas (naranja, azul con morado y verde).", { x: 6.2, y: 3.72, w: 4.3, h: 0.24, fontSize: 9.5, italic: true, color: MUT, align: "center", objectName: "Explicación evidencia" });
   await img("d_sparkle_na", 5.55, 0.55, 0.38); await img("d_sparkle_az", 5.3, 1.1, 0.22); await img("d_heart_mo", 5.6, 3.05, 0.34);
   await img("d_candle_ve", 4.95, 2.05, 0.62);
 
   // ---------- 1. LO QUE APRENDÍ ----------
   card(0.5, 4.05, 10, 1.15, "mo", "Lo que aprendí");
   await secTitle(1, 0.65, 3.78);
-  T([{ text: "Aprendí a hacer " }, { text: "velas de parafina en vaso", options: { bold: true } },
-     { text: " desde cero: derretir la cera a baño María, darle color con crayola y aroma con esencias. " },
-     { text: "En casa", options: { bold: true, color: P.mo[2] } }, { text: " ahora hago mis propias velas para relajarme o regalar, y " },
-     { text: "en la escuela", options: { bold: true, color: P.mo[2] } }, { text: " aprendí a planear algo y terminarlo a tiempo." }],
+  T([{ text: "Nunca había hecho velas y ahora ya sé cómo. Derrito la " }, { text: "parafina a baño María", options: { bold: true } },
+     { text: ", la pinto con crayola y le echo esencia. " },
+     { text: "En mi casa", options: { bold: true, color: P.mo[2] } }, { text: " las prendo para relajarme y ya le regalé una a mi mamá. " },
+     { text: "En la escuela", options: { bold: true, color: P.mo[2] } }, { text: " me sirvió para organizarme y entregar a tiempo, que casi nunca me pasa." }],
     { x: 0.85, y: 4.4, w: 9.3, h: 0.72, fontSize: 12.5, lineSpacingMultiple: 1.05, objectName: "Texto aprendizaje" });
 
   // ---------- 2. SMART ----------
   card(0.5, 5.6, 4.85, 3.35, "az", "Objetivo SMART");
   await secTitle(2, 0.65, 5.33);
   await img("hw_cumplido", 3.85, 5.72, 0.36, { rotate: -8 });
-  const smart = [["S", "mo", "Qué hice: ", "3 velas de parafina en vaso, cada una de distinto color y aroma."],
-    ["M", "az", "Cómo lo medí: ", "3 de 3 velas listas, con la mecha centrada, sin grietas y que encienden bien."],
-    ["A", "ve", "Por qué era realista: ", "materiales baratos, cerca de mi casa y con tutoriales."],
-    ["R", "na", "Para qué me sirvió: ", "aprender algo con mis manos y ver que podría venderlas."],
-    ["T", "mo", "Fecha de cierre: ", "7 de diciembre de 2026 (empecé el 30 de noviembre)."]];
+  const smart = [["S", "mo", "Qué hice: ", "3 velas de parafina en vaso, cada una de un color diferente."],
+    ["M", "az", "Cómo lo medí: ", "que prendieran bien y no tuvieran grietas. Me salieron las 3."],
+    ["A", "ve", "Por qué era realista: ", "todo lo compré cerca de mi casa y no gasté mucho."],
+    ["R", "na", "Para qué me sirvió: ", "quería hacer algo con mis manos y ver si se pueden vender."],
+    ["T", "mo", "Fecha de cierre: ", "7 de diciembre de 2026 (empecé el 30 de nov)."]];
   smart.forEach(([L, k, lab, txt], i) => {
     const y = 6.18 + i * 0.53;
     s.addText(L, { shape: pres.shapes.OVAL, x: 0.78, y, w: 0.4, h: 0.4, fill: { color: P[k][1] }, line: { color: P[k][2], width: 1.5 },
@@ -85,14 +86,14 @@ async function dims(file) { const m = await sharp(file).metadata(); return [m.wi
   // ---------- 3. FODA ----------
   card(5.65, 5.6, 4.85, 3.35, "ve", "FODA");
   await secTitle(3, 5.8, 5.33);
-  const foda = [["Fortalezas", "mo", "Creatividad para combinar colores. Aprendo rápido con tutoriales.", -2],
-    ["Oportunidades", "az", "Materiales baratos en la papelería. Diciembre es temporada de regalos.", 1.5],
-    ["Debilidades", "na", "Me distraigo con el celular. Me desespera esperar el secado.", 1.5],
-    ["Amenazas", "ve", "Riesgo de quemarme con la cera. Semana de exámenes.", -1.5]];
+  const foda = [["Fortalezas", "mo", "Se me da combinar colores y le entiendo rápido a los videos.", -2],
+    ["Oportunidades", "az", "En la papelería todo es barato y en diciembre la gente busca regalos.", 1.5],
+    ["Debilidades", "na", "Me distraigo mucho con el celular y me desespera esperar a que seque.", 1.5],
+    ["Amenazas", "ve", "Me puedo quemar con la cera y esa semana tenía exámenes.", -1.5]];
   foda.forEach(([t, k, txt, rot], i) => note(5.92 + (i % 2) * 2.27, 6.1 + Math.floor(i / 2) * 1.08, 2.08, 0.95, k, rot,
     [{ text: t, options: { bold: true, color: P[k][2], fontSize: 13, breakLine: true } }, { text: txt }], `FODA ${t}`));
-  s.addText([{ text: "Habilidad blanda: ", options: { bold: true, color: P.na[2] } }, { text: "paciencia y tolerancia a la frustración.", options: { breakLine: true } },
-    { text: "Mi entorno: ", options: { bold: true, color: P.na[2] } }, { text: "cocina compartida y semana de exámenes." }],
+  s.addText([{ text: "Habilidad blanda: ", options: { bold: true, color: P.na[2] } }, { text: "paciencia y no enojarme si algo sale mal.", options: { breakLine: true } },
+    { text: "Mi entorno: ", options: { bold: true, color: P.na[2] } }, { text: "la cocina la usa toda mi familia y tenía que esperar." }],
     { shape: pres.shapes.ROUNDED_RECTANGLE, rectRadius: 0.1, x: 5.92, y: 8.28, w: 4.35, h: 0.52, fill: { color: P.na[0] }, line: { color: P.na[2], width: 1, dashType: "dash" },
       margin: [4, 10, 4, 10], fontFace: "Calibri", fontSize: 10.5, color: TX, valign: "middle", objectName: "Habilidad blanda" });
 
@@ -101,9 +102,9 @@ async function dims(file) { const m = await sharp(file).metadata(); return [m.wi
   await secTitle(4, 0.65, 9.18);
   T("del 30 de noviembre al 7 de diciembre de 2026", { x: 5.6, y: 9.58, w: 4.65, h: 0.28, fontSize: 12, italic: true, color: MUT, align: "right", valign: "middle" });
   s.addShape(pres.shapes.LINE, { x: 1.3, y: 10.38, w: 8.4, h: 0, line: { color: "CBBFE6", width: 2.25, dashType: "dash" }, objectName: "Línea de tiempo" });
-  const crono = [["30 nov", "Investigué y definí mi objetivo", "mo"], ["1 dic", "Compré los materiales", "mo"], ["2 dic", "Preparé vasos y mechas", "az"],
-    ["3 dic", "Hice la vela azul y morada", "az"], ["4 dic", "Corregí la 1ª e hice la naranja", "na"], ["5 dic", "Hice la vela verde", "ve"],
-    ["6 dic", "Secado y decoración", "ve"], ["7 dic", "Armé mi infografía", "na"]];
+  const crono = [["30 nov", "Vi videos y puse mi meta", "mo"], ["1 dic", "Fui por los materiales", "mo"], ["2 dic", "Preparé vasos y mechas", "az"],
+    ["3 dic", "Hice la azul con morado", "az"], ["4 dic", "Arreglé la 1ª e hice la naranja", "na"], ["5 dic", "Hice la verde", "ve"],
+    ["6 dic", "Las dejé secar y las decoré", "ve"], ["7 dic", "Hice mi infografía", "na"]];
   for (const [i, [d, t, k]] of crono.entries()) {
     const cx = 1.3 + i * (8.4 / 7);
     T(d, { x: cx - 0.62, y: 9.84, w: 1.24, h: 0.26, fontSize: 12, bold: true, color: P[k][2], align: "center", objectName: `Fecha ${d}` });
@@ -112,41 +113,32 @@ async function dims(file) { const m = await sharp(file).metadata(); return [m.wi
   }
 
   // ---------- 5. EISENHOWER ----------
-  card(0.5, 11.8, 4.85, 2.55, "mo", "Matriz de Eisenhower");
+  card(0.5, 11.8, 10, 2.55, "mo", "Matriz de Eisenhower");
   await secTitle(5, 0.65, 11.53);
-  const eis = [["Hacer ahora", "mo", IC.fire, "Comprar materiales y hacer las 3 velas antes del sábado.", -1.5],
-    ["Programar", "az", IC.cal, "Decorar las velas y tomar fotos de todo el proceso.", 1.5],
-    ["Delegar", "ve", IC.hand, "Mi mamá me acompaña a comprar y mi hermano toma fotos.", 1],
-    ["Eliminar", "na", IC.trash, "Redes sociales mientras trabajo y adornos caros.", -1.5]];
-  eis.forEach(([t, k, ic, txt, rot], i) => {
-    const x = 0.75 + (i % 2) * 2.27, y = 12.3 + Math.floor(i / 2) * 0.98;
-    note(x, y, 2.08, 0.86, k, rot, [{ text: t, options: { bold: true, color: P[k][2], fontSize: 12.5, breakLine: true } }, { text: txt, options: { fontSize: 10 } }], `Eisenhower ${t}`);
+  T("qué hice primero y qué dejé", { x: 5.6, y: 11.93, w: 4.65, h: 0.28, fontSize: 12, italic: true, color: MUT, align: "right", valign: "middle" });
+  const eis = [["Hacer ahora", "mo", "Comprar todo y hacer las velas antes del sábado.", -1.5],
+    ["Programar", "az", "Decorarlas y tomarle foto a cada paso.", 1.5],
+    ["Delegar", "ve", "Mi mamá me llevó a comprar y mi hermano me ayudó con las fotos.", 1],
+    ["Eliminar", "na", "Estar en TikTok mientras trabajaba y comprar adornos caros.", -1.5]];
+  eis.forEach(([t, k, txt, rot], i) => {
+    note(0.8 + i * 2.42, 12.5, 2.2, 1.45, k, rot, [{ text: t, options: { bold: true, color: P[k][2], fontSize: 16, breakLine: true } }, { text: txt, options: { fontSize: 13.5 } }], `Eisenhower ${t}`);
   });
 
-  // ---------- 6. EVIDENCIAS ----------
-  card(5.65, 11.8, 4.85, 2.55, "az", "Evidencias");
-  await secTitle(6, 5.8, 11.53);
-  await polaroid(4, "hw_cap_esencia", 5.92, 12.3, 2.05, 1.62, -3, "Evidencia proceso");
-  await polaroid(2, "hw_cap_bano", 8.25, 12.3, 2.05, 1.62, 2.5, "Evidencia baño María");
-  T("Proceso: agrego esencia a la cera morada ya derretida.", { x: 5.85, y: 13.98, w: 2.2, h: 0.34, fontSize: 9.5, color: MUT, objectName: "Explicación evidencia 1" });
-  T("Baño María: la cera se derrite sin tocar el fuego.", { x: 8.2, y: 13.98, w: 2.2, h: 0.34, fontSize: 9.5, color: MUT, objectName: "Explicación evidencia 2" });
-  await img("washi_az", 6.45, 12.17, 0.28, { rotate: -6 }); await img("washi_na", 8.8, 12.17, 0.28, { rotate: 5 });
-
-  // ---------- 7. VENTAJAS / DESVENTAJAS ----------
+  // ---------- 6. VENTAJAS / DESVENTAJAS ----------
   card(0.5, 14.8, 4.85, 1.5, "ve", "Ventajas y desventajas");
-  await secTitle(7, 0.65, 14.53);
-  const pro = ["Es barato", "Relaja y aromatiza", "Se puede regalar o vender"], con = ["Riesgo de quemaduras", "La crayola tapa la mecha", "El secado tarda horas"];
+  await secTitle(6, 0.65, 14.53);
+  const pro = ["Sale barato", "Huelen rico y relajan", "Las puedes regalar o vender"], con = ["Te puedes quemar", "La crayola tapa la mecha", "Tardan horas en secar"];
   [[pro, IC.ok, 0.8], [con, IC.no, 3.05]].forEach(([arr, ic, x]) => arr.forEach((t, i) => {
     const y = 15.27 + i * 0.32;
     s.addImage({ data: ic, x, y: y + 0.035, w: 0.18, h: 0.18, altText: "" });
     T(t, { x: x + 0.26, y, w: 2.0, h: 0.26, fontSize: 11.5, valign: "middle", objectName: `Item ${t}` });
   }));
 
-  // ---------- 8. RETO Y MEJORA ----------
+  // ---------- 7. RETO Y MEJORA ----------
   card(5.65, 14.8, 4.85, 1.5, "na", "Reto y mejora", P.na[0]);
-  await secTitle(8, 5.8, 14.53);
-  T([{ text: "Reto: ", options: { bold: true, color: P.mo[2] } }, { text: "mi primera vela se hundió alrededor de la mecha y quedó un hoyo; lo rellené con un poco más de cera.", options: { breakLine: true } },
-     { text: "Mejora: ", options: { bold: true, color: P.na[2] } }, { text: "la próxima vez usaré termómetro y colorante para velas en lugar de crayola." }],
+  await secTitle(7, 5.8, 14.53);
+  T([{ text: "Reto: ", options: { bold: true, color: P.mo[2] } }, { text: "la primera vela se me hundió en medio, junto a la mecha, y quedó un hoyo. Lo tapé echándole más cera.", options: { breakLine: true } },
+     { text: "Mejora: ", options: { bold: true, color: P.na[2] } }, { text: "para la próxima voy a usar termómetro y colorante de velas, porque la crayola no se mezcla bien." }],
     { x: 5.9, y: 15.22, w: 4.4, h: 1.0, fontSize: 11, paraSpaceAfter: 5, objectName: "Texto reto y mejora" });
   await img("d_heart_na", 10.0, 14.62, 0.36); await img("d_sparkle_mo", 0.2, 9.0, 0.3); await img("d_sparkle_ve", 10.55, 11.4, 0.28);
 
