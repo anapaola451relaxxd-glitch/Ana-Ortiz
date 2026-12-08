@@ -1,0 +1,203 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><title>Infografía · Mis velas artesanales</title><link rel="stylesheet" href="fonts/fonts.css"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#efe9f6}
+body{font-family:'Nunito',sans-serif;color:#2E2A4A;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+h1,h2,h3,.f{font-family:'Fredoka',sans-serif}
+.hand{font-family:'Caveat',cursive}
+.spk{position:absolute;line-height:1;pointer-events:none}
+.ic{width:18px;height:18px;flex:0 0 18px;margin-top:1px}
+.icbig{width:34px;height:34px}
+ul.chk{list-style:none}
+ul.chk li{display:flex;gap:8px;align-items:flex-start;margin:5px 0;line-height:1.3}
+.page ul.chk li{font-size:16.5px;margin:8px 0}
+.az{--c:#3B7FD0;--cc:#E1EEFC}.mo{--c:#7A4FCB;--cc:#EEE6FC}.na{--c:#F0882A;--cc:#FDEBDA}.ve{--c:#36A46E;--cc:#DDF3E6}
+
+@page{size:11in 17in;margin:0}
+.poster{width:11in;height:17in;margin:0 auto;position:relative;overflow:hidden;padding:28px 38px 22px;
+ background:
+  radial-gradient(circle at 0% 0%, #e7dcfb 0, transparent 300px),
+  radial-gradient(circle at 100% 18%, #dcebfd 0, transparent 320px),
+  radial-gradient(circle at 0% 70%, #dff5e8 0, transparent 320px),
+  radial-gradient(circle at 100% 100%, #fde6cf 0, transparent 340px),
+  #FFFCF7}
+header{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+header .tt small{display:inline-block;font-family:'Fredoka';font-weight:600;font-size:15px;letter-spacing:2px;text-transform:uppercase;
+  background:#7A4FCB;color:#fff;padding:5px 14px;border-radius:30px}
+header h1{font-size:64px;line-height:.95;margin:8px 0 6px;font-weight:700;
+  background:linear-gradient(90deg,#7A4FCB,#3B7FD0 45%,#36A46E 70%,#F0882A);-webkit-background-clip:text;background-clip:text;color:transparent}
+header .who{font-size:16px;font-weight:700;color:#5b5677}
+header .who b{color:#2E2A4A}
+header .velas{display:flex;align-items:flex-end;gap:4px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.card{position:relative;background:#fff;border:2.5px solid var(--c);border-radius:22px;padding:11px 18px 12px;box-shadow:0 5px 0 var(--cc)}
+.card h2{display:flex;align-items:center;gap:10px;font-size:23px;font-weight:600;color:var(--c);margin-bottom:8px}
+.num{width:34px;height:34px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font-size:19px;font-weight:700;flex:0 0 34px}
+.card p{font-size:15px;line-height:1.38}
+.full{grid-column:1/-1}
+.kv{display:grid;grid-template-columns:132px 1fr;gap:5px 10px;font-size:14.3px;line-height:1.3}
+.kv dt{font-weight:800;color:var(--c)}
+.tag{display:inline-block;background:var(--c);color:#fff;font-family:'Fredoka';font-weight:600;font-size:12px;padding:2px 10px;border-radius:20px;margin-left:auto}
+.q4{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.q{border-radius:14px;padding:8px 11px;background:var(--cc);font-size:13.6px;line-height:1.3}
+.q b{display:block;font-family:'Fredoka';font-weight:600;font-size:15.5px;color:var(--c);margin-bottom:2px}
+.soft{margin-top:9px;font-size:13.8px;line-height:1.35;background:#FFF7EC;border:1.5px dashed #F0882A;border-radius:12px;padding:7px 11px}
+.tl{list-style:none;position:relative;padding-left:8px}
+.tl:before{content:"";position:absolute;left:58px;top:6px;bottom:6px;width:3px;background:linear-gradient(#7A4FCB,#3B7FD0,#36A46E,#F0882A);border-radius:3px}
+.tl li{display:flex;align-items:center;gap:16px;font-size:14px;margin:2.5px 0;line-height:1.25}
+.tl .d{width:44px;font-family:'Fredoka';font-weight:600;font-size:12.5px;text-align:right;color:#6b6688;line-height:1.05}
+.tl .dot{width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--k);flex:0 0 13px;position:relative;z-index:1}
+.ev{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.ph{height:150px;border:3px dashed #b9a7e6;border-radius:18px;background:repeating-linear-gradient(45deg,#faf7ff,#faf7ff 12px,#f3eefe 12px,#f3eefe 24px);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;color:#9a88cf;font-family:'Fredoka';font-size:17px;gap:6px}
+.cap{margin-top:7px;font-size:14px;line-height:1.3}
+.cap b{color:var(--c)}
+ul.chk.pro li,ul.chk.con li{font-size:14px;margin:1px 0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mini{font-family:'Fredoka';font-weight:600;font-size:16px;margin-bottom:2px}
+footer{margin-top:6px;text-align:center}
+footer .frase{font-family:'Caveat';font-size:34px;font-weight:700;color:#7A4FCB;line-height:1}
+footer .src{margin-top:4px;font-size:11px;line-height:1.45;color:#5b5677;text-align:left;background:#ffffffcc;border-radius:14px;padding:8px 14px;border:1.5px solid #e2daf3}
+footer .src b{font-family:'Fredoka';color:#2E2A4A}
+</style></head><body>
+<div class="poster">
+<span class="spk" style="left:470px;top:30px;font-size:26px;color:#7A4FCB">✦</span><span class="spk" style="left:520px;top:120px;font-size:16px;color:#3B7FD0">✦</span><span class="spk" style="left:980px;top:330px;font-size:20px;color:#F0882A">✦</span><span class="spk" style="left:20px;top:560px;font-size:18px;color:#36A46E">✦</span><span class="spk" style="left:1020px;top:780px;font-size:16px;color:#7A4FCB">✦</span><span class="spk" style="left:14px;top:1150px;font-size:20px;color:#3B7FD0">✦</span><span class="spk" style="left:1018px;top:1240px;font-size:18px;color:#36A46E">✦</span>
+<header>
+ <div class="tt">
+  <small>Proyecto personal · Desarrollo Personal</small>
+  <h1>Mis velas<br>artesanales</h1>
+  <div class="who"><b>Javier Ortiz Tolentino</b> · CECyT 16 · Grupo 1TM20 · 8 de diciembre de 2026</div>
+ </div>
+ <div class="velas"><svg viewBox="0 0 100 140" width="80" height="112" aria-hidden="true">
+    <defs><linearGradient id="wx0" x1="0" y1="0" x2="0" y2="1"><stop offset="0.0%" stop-color="#F0882A"/><stop offset="100.0%" stop-color="#F0882A"/></linearGradient>
+    <radialGradient id="gl0"><stop offset="0" stop-color="#FFD66B" stop-opacity=".75"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+    <ellipse cx="50" cy="26" rx="20" ry="24" fill="url(#gl0)"/>
+      <path d="M50 6 C60 20 62 30 50 42 C38 30 40 20 50 6Z" fill="#FFB224"/>
+      <path d="M50 20 C55 28 55 34 50 40 C45 34 45 28 50 20Z" fill="#FFF4C8"/>
+    <rect x="49" y="40" width="2.2" height="18" rx="1" fill="#4b3a2a"/>
+    <path d="M20.6 60 L79.4 60 L77.6 130 Q77.4 133.5 74 133.5 L26 133.5 Q22.6 133.5 22.4 130 Z" fill="url(#wx0)"/>
+    <ellipse cx="50" cy="60" rx="29.4" ry="5" fill="#F0882A"/><ellipse cx="50" cy="60" rx="29.4" ry="5" fill="#fff" opacity=".28"/>
+    <path d="M17 49 L83 49 L79 132 Q78.8 137 74 137 L26 137 Q21.2 137 21 132 Z" fill="#fff" fill-opacity=".22" stroke="#9DB0C8" stroke-width="2.4"/>
+    <path d="M27 64 L29.5 126" stroke="#fff" stroke-opacity=".65" stroke-width="4" stroke-linecap="round"/>
+    <rect x="20.2" y="98" width="59.6" height="8" fill="#36A46E"/>
+    <path d="M50 102 l-9 -6 v12z M50 102 l9 -6 v12z" fill="#36A46E" stroke="#fff" stroke-width=".8"/>
+    </svg><svg viewBox="0 0 100 140" width="106" height="148" aria-hidden="true">
+    <defs><linearGradient id="wx1" x1="0" y1="0" x2="0" y2="1"><stop offset="0.0%" stop-color="#7A4FCB"/><stop offset="50.0%" stop-color="#7A4FCB"/><stop offset="50.0%" stop-color="#3B7FD0"/><stop offset="100.0%" stop-color="#3B7FD0"/></linearGradient>
+    <radialGradient id="gl1"><stop offset="0" stop-color="#FFD66B" stop-opacity=".75"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+    <ellipse cx="50" cy="26" rx="20" ry="24" fill="url(#gl1)"/>
+      <path d="M50 6 C60 20 62 30 50 42 C38 30 40 20 50 6Z" fill="#FFB224"/>
+      <path d="M50 20 C55 28 55 34 50 40 C45 34 45 28 50 20Z" fill="#FFF4C8"/>
+    <rect x="49" y="40" width="2.2" height="18" rx="1" fill="#4b3a2a"/>
+    <path d="M20.6 60 L79.4 60 L77.6 130 Q77.4 133.5 74 133.5 L26 133.5 Q22.6 133.5 22.4 130 Z" fill="url(#wx1)"/>
+    <ellipse cx="50" cy="60" rx="29.4" ry="5" fill="#7A4FCB"/><ellipse cx="50" cy="60" rx="29.4" ry="5" fill="#fff" opacity=".28"/>
+    <path d="M17 49 L83 49 L79 132 Q78.8 137 74 137 L26 137 Q21.2 137 21 132 Z" fill="#fff" fill-opacity=".22" stroke="#9DB0C8" stroke-width="2.4"/>
+    <path d="M27 64 L29.5 126" stroke="#fff" stroke-opacity=".65" stroke-width="4" stroke-linecap="round"/>
+    <rect x="20.2" y="98" width="59.6" height="8" fill="#F0882A"/>
+    <path d="M50 102 l-9 -6 v12z M50 102 l9 -6 v12z" fill="#F0882A" stroke="#fff" stroke-width=".8"/>
+    </svg><svg viewBox="0 0 100 140" width="80" height="112" aria-hidden="true">
+    <defs><linearGradient id="wx2" x1="0" y1="0" x2="0" y2="1"><stop offset="0.0%" stop-color="#36A46E"/><stop offset="100.0%" stop-color="#36A46E"/></linearGradient>
+    <radialGradient id="gl2"><stop offset="0" stop-color="#FFD66B" stop-opacity=".75"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+    <ellipse cx="50" cy="26" rx="20" ry="24" fill="url(#gl2)"/>
+      <path d="M50 6 C60 20 62 30 50 42 C38 30 40 20 50 6Z" fill="#FFB224"/>
+      <path d="M50 20 C55 28 55 34 50 40 C45 34 45 28 50 20Z" fill="#FFF4C8"/>
+    <rect x="49" y="40" width="2.2" height="18" rx="1" fill="#4b3a2a"/>
+    <path d="M20.6 60 L79.4 60 L77.6 130 Q77.4 133.5 74 133.5 L26 133.5 Q22.6 133.5 22.4 130 Z" fill="url(#wx2)"/>
+    <ellipse cx="50" cy="60" rx="29.4" ry="5" fill="#36A46E"/><ellipse cx="50" cy="60" rx="29.4" ry="5" fill="#fff" opacity=".28"/>
+    <path d="M17 49 L83 49 L79 132 Q78.8 137 74 137 L26 137 Q21.2 137 21 132 Z" fill="#fff" fill-opacity=".22" stroke="#9DB0C8" stroke-width="2.4"/>
+    <path d="M27 64 L29.5 126" stroke="#fff" stroke-opacity=".65" stroke-width="4" stroke-linecap="round"/>
+    <rect x="20.2" y="98" width="59.6" height="8" fill="#7A4FCB"/>
+    <path d="M50 102 l-9 -6 v12z M50 102 l9 -6 v12z" fill="#7A4FCB" stroke="#fff" stroke-width=".8"/>
+    </svg></div>
+</header>
+
+<div class="grid">
+ <section class="card mo full">
+  <h2><span class="num">1</span>Lo que aprendí</h2>
+  <p>Aprendí a hacer <b>velas de parafina en vaso</b> desde cero: derretir la cera a baño María, darle color con crayola y aroma con esencias.
+  Me sirve <b>en casa</b>, porque ahora hago mis propias velas para relajarme o regalarlas, y <b>en la escuela</b>, porque aprendí a planear algo y terminarlo a tiempo.</p>
+ </section>
+
+ <section class="card az">
+  <h2><span class="num">2</span>Mi objetivo SMART <span class="tag">¡Cumplido!</span></h2>
+  <dl class="kv">
+   <dt>Qué hice</dt><dd>3 velas de parafina en vaso, cada una de distinto color y aroma.</dd>
+   <dt>Cómo lo medí</dt><dd><b>3 de 3</b> velas terminadas, con la mecha centrada, sin grietas y que encienden bien.</dd>
+   <dt>Por qué era realista</dt><dd>Los materiales son baratos, los conseguí cerca de mi casa y tenía tutoriales para guiarme.</dd>
+   <dt>Para qué me sirvió</dt><dd>Para aprender algo con mis manos y darme cuenta de que podría venderlas.</dd>
+   <dt>Fecha de cierre</dt><dd><b>7 de diciembre de 2026</b></dd>
+  </dl>
+ </section>
+
+ <section class="card ve">
+  <h2><span class="num">3</span>Mi FODA</h2>
+  <div class="q4">
+   <div class="q mo"><b>Fortalezas</b>Creatividad para combinar colores. Aprendo rápido viendo tutoriales.</div>
+   <div class="q az"><b>Oportunidades</b>Materiales baratos en la papelería. Diciembre es temporada de regalos.</div>
+   <div class="q na"><b>Debilidades</b>Me distraigo con el celular. Me desespero esperando el secado.</div>
+   <div class="q ve"><b>Amenazas</b>Riesgo de quemarme con la cera. Semana de exámenes de fin de semestre.</div>
+  </div>
+  <div class="soft"><b>Habilidad blanda a prueba:</b> paciencia y tolerancia a la frustración.<br>
+  <b>Factor real de mi entorno:</b> compartir la cocina con mi familia y tener poco tiempo por los exámenes.</div>
+ </section>
+
+ <section class="card na">
+  <h2><span class="num">4</span>Matriz de Eisenhower</h2>
+  <div class="q4">
+   <div class="q mo"><b>Hacer ahora</b>Comprar parafina, mechas, esencias y vasos. Hacer las 3 velas antes del sábado.</div>
+   <div class="q az"><b>Programar</b>Decorar los vasos con listón. Tomar fotos de todo el proceso.</div>
+   <div class="q ve"><b>Delegar</b>Pedirle a mi mamá que me acompañe a comprar. Pedirle a mi hermano que tome fotos.</div>
+   <div class="q na"><b>Eliminar</b>Ver redes sociales mientras trabajo. Comprar adornos caros que no hacían falta.</div>
+  </div>
+ </section>
+
+ <section class="card mo">
+  <h2><span class="num">5</span>Cronograma <span class="tag">30 nov – 7 dic</span></h2>
+  <ul class="tl">
+   <li style="--k:#7A4FCB"><span class="d">Lun<br>30 nov</span><span class="dot"></span><span>Investigué y definí mi objetivo.</span></li>
+   <li style="--k:#7A4FCB"><span class="d">Mar<br>1 dic</span><span class="dot"></span><span>Compré los materiales.</span></li>
+   <li style="--k:#3B7FD0"><span class="d">Mié<br>2 dic</span><span class="dot"></span><span>Pegué las mechas en los vasos y rallé las crayolas.</span></li>
+   <li style="--k:#3B7FD0"><span class="d">Jue<br>3 dic</span><span class="dot"></span><span>Hice la vela azul con morado.</span></li>
+   <li style="--k:#F0882A"><span class="d">Vie<br>4 dic</span><span class="dot"></span><span>Corregí la primera vela e hice la naranja.</span></li>
+   <li style="--k:#36A46E"><span class="d">Sáb<br>5 dic</span><span class="dot"></span><span>Hice la vela verde.</span></li>
+   <li style="--k:#36A46E"><span class="d">Dom<br>6 dic</span><span class="dot"></span><span>Secado, corte de mecha y decoración.</span></li>
+   <li style="--k:#F0882A"><span class="d">Lun<br>7 dic</span><span class="dot"></span><span>Armé mi infografía y revisé la lista de cotejo.</span></li>
+  </ul>
+ </section>
+
+ <section class="card az full">
+  <h2><span class="num">6</span>Evidencias</h2>
+  <div class="ev">
+   <div><div class="ph"><svg viewBox="0 0 24 24" class="icbig"><path d="M4 7h3l2-3h6l2 3h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="13" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Pega aquí tu foto del proceso</div>
+    <p class="cap"><b>Proceso:</b> derritiendo la parafina a baño María junto con la crayola para darle color.</p></div>
+   <div><div class="ph"><svg viewBox="0 0 24 24" class="icbig"><path d="M4 7h3l2-3h6l2 3h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="13" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Pega aquí tu foto final</div>
+    <p class="cap"><b>Resultado:</b> mis 3 velas terminadas: azul con morado (lavanda), naranja (naranja dulce) y verde (menta).</p></div>
+  </div>
+ </section>
+
+ <section class="card ve">
+  <h2><span class="num">7</span>Ventajas y desventajas</h2>
+  <div class="two">
+   <div><div class="mini" style="color:#36A46E">Ventajas</div><ul class="chk pro">
+    <li><span style="color:#36A46E"><svg viewBox="0 0 24 24" class="ic"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="M7 12.5l3.2 3.2L17.5 8.5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Es barato.</span></li><li><span style="color:#36A46E"><svg viewBox="0 0 24 24" class="ic"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="M7 12.5l3.2 3.2L17.5 8.5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Relaja y aromatiza.</span></li><li><span style="color:#36A46E"><svg viewBox="0 0 24 24" class="ic"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="M7 12.5l3.2 3.2L17.5 8.5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Se puede regalar o vender.</span></li><li><span style="color:#36A46E"><svg viewBox="0 0 24 24" class="ic"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="M7 12.5l3.2 3.2L17.5 8.5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Cada vela queda única.</span></li></ul></div>
+   <div><div class="mini" style="color:#F0882A">Desventajas</div><ul class="chk con">
+    <li><span><svg viewBox="0 0 24 24" class="ic"><path d="M12 2L23 21H1Z" fill="#F7B733" stroke="#C98400" stroke-width="1.2" stroke-linejoin="round"/><rect x="11" y="8" width="2" height="7" rx="1" fill="#5a3b00"/><circle cx="12" cy="18" r="1.2" fill="#5a3b00"/></svg></span><span>Riesgo de quemaduras.</span></li><li><span><svg viewBox="0 0 24 24" class="ic"><path d="M12 2L23 21H1Z" fill="#F7B733" stroke="#C98400" stroke-width="1.2" stroke-linejoin="round"/><rect x="11" y="8" width="2" height="7" rx="1" fill="#5a3b00"/><circle cx="12" cy="18" r="1.2" fill="#5a3b00"/></svg></span><span>La crayola puede tapar la mecha.</span></li><li><span><svg viewBox="0 0 24 24" class="ic"><path d="M12 2L23 21H1Z" fill="#F7B733" stroke="#C98400" stroke-width="1.2" stroke-linejoin="round"/><rect x="11" y="8" width="2" height="7" rx="1" fill="#5a3b00"/><circle cx="12" cy="18" r="1.2" fill="#5a3b00"/></svg></span><span>El secado tarda horas.</span></li><li><span><svg viewBox="0 0 24 24" class="ic"><path d="M12 2L23 21H1Z" fill="#F7B733" stroke="#C98400" stroke-width="1.2" stroke-linejoin="round"/><rect x="11" y="8" width="2" height="7" rx="1" fill="#5a3b00"/><circle cx="12" cy="18" r="1.2" fill="#5a3b00"/></svg></span><span>La parafina suelta algo de humo.</span></li></ul></div>
+  </div>
+ </section>
+
+ <section class="card na">
+  <h2><span class="num">8</span>Mi reto y mi mejora</h2>
+  <p><b style="color:#F0882A">Reto:</b> al secarse, mi primera vela se hundió alrededor de la mecha y le quedó un hoyo. Lo resolví derritiendo un poquito más de cera y rellenándolo.</p>
+  <p style="margin-top:7px"><b style="color:#7A4FCB">Mejora:</b> en mi próximo proyecto usaré un termómetro de cocina y colorante especial para velas en lugar de crayola.</p>
+ </section>
+</div>
+
+<footer>
+ <div class="frase">“Pequeñas luces, grandes momentos”</div>
+ <div class="src"><b>Fuentes:</b>
+  Consumer.es. (s. f.). <i>Cómo hacer velas artesanales</i>. ·
+  Idealista. (2025). <i>¿Cómo hacer velas caseras? Guía completa con el paso a paso</i>. ·
+  Tiendanube. (s. f.). <i>Cómo hacer velas caseras: guía paso a paso</i>. ·
+  Asana. (s. f.). <i>Matriz de Eisenhower: cómo priorizar tu lista de tareas pendientes</i>. ·
+  UNAM, Unidad de Apoyo para el Aprendizaje. (s. f.). <i>FODA</i>.
+ </div>
+</footer>
+</div></body></html>
